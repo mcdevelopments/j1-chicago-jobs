@@ -1,10 +1,21 @@
 {
-  "scan_date": "2026-12-22",
-  "scanned_at": "2026-12-22T19:49:39Z",
+  "scan_date": "2026-12-23",
+  "scanned_at": "2026-12-23T19:28:08Z",
   "location": "Lincoln Park, Chicago, IL",
   "radius_miles": 13,
-  "total_jobs": 4,
+  "total_jobs": 5,
   "jobs": [
+    {
+      "title": "Summer Day Camp Counselor-Intern",
+      "company": "KE Camps",
+      "location": "Park Ridge, Cook County",
+      "url": "https://www.adzuna.com/land/ad/6018560213?se=2vE66wb_8RG9T98GgRMdPQ&utm_medium=api&utm_source=7c00c798&v=C6460341F8CCD64FCFAAD7F3E834D073B558FE5C",
+      "description": "Job Description Job Description KE Camps is the leading provider of summer camps for country clubs nationwide. We partner with over 230 private clubs all over the country to implement traditional-style day camps for elementary-aged children. Our Staff are the backbone of our programs and therefore, we pride ourselves on giving them an incredible amount of support. As a staff member, we guarantee you will feel a part of the KE Camps Team! Our Camp",
+      "date_posted": "2026-12-23",
+      "salary": "$26,459 – $26,459",
+      "source": "Adzuna",
+      "j1_score": 84
+    },
     {
       "title": "2027 Summer Camp Counselor",
       "company": "Wilmette Park District",

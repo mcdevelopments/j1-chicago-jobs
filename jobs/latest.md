@@ -1,15 +1,27 @@
 # 🏙️ Chicago J1 Summer Jobs — Daily Scan
 
-**Date:** December 22, 2026  
+**Date:** December 23, 2026  
 **Area:** Lincoln Park, Chicago, IL + 13 mile radius  
-**Total listings:** 4  
-**Top J1 picks (score ≥ 65):** 4
+**Total listings:** 5  
+**Top J1 picks (score ≥ 65):** 5
 
 > Automated daily scan for summer & seasonal jobs suited to a J1 Work & Travel visa holder. Jobs scored 0–100: entry-level, seasonal, hospitality roles score highest.
 
 ---
 
 ## ⭐ Top J1-Recommended Listings
+
+### Summer Day Camp Counselor-Intern
+**Company:** KE Camps  
+**Location:** Park Ridge, Cook County  
+**Salary:** $26,459 – $26,459  
+**J1 Score:** 🟢 84/100  
+**Posted:** 2026-12-23 | **Source:** Adzuna  
+**Apply:** [View listing](https://www.adzuna.com/land/ad/6018560213?se=2vE66wb_8RG9T98GgRMdPQ&utm_medium=api&utm_source=7c00c798&v=C6460341F8CCD64FCFAAD7F3E834D073B558FE5C)
+
+> Job Description Job Description KE Camps is the leading provider of summer camps for country clubs nationwide. We partner with over 230 private clubs all over the country to implement traditional-style day camps for elementary-aged children. Our Staff are the backbone of our programs and therefore, we pride ourselves on giving them an incredible amount of support. As a staff member, we guarantee you will feel a part of the KE Camps Team! Our Camp
+
+---
 
 ### 2027 Summer Camp Counselor
 **Company:** Wilmette Park District  
