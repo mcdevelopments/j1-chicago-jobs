@@ -1,0 +1,20 @@
+{
+  "scan_date": "2026-12-24",
+  "scanned_at": "2026-12-24T19:25:06Z",
+  "location": "Lincoln Park, Chicago, IL",
+  "radius_miles": 13,
+  "total_jobs": 1,
+  "jobs": [
+    {
+      "title": "2027 Summer Camp Counselor",
+      "company": "Wilmette Park District",
+      "location": "Wilmette, Cook County",
+      "url": "https://www.adzuna.com/details/6009776814?utm_medium=api&utm_source=7c00c798",
+      "description": "Description The Wilmette Park District offers Summer Short-term staff the following benefits: Individual Seasonal Beach and Pool Pass, One (1) parking decal for Gillson Beach (over 16 years of age only), Individual Center Fitness Club Membership for June – August the current year of employment. JOB SUMMARY: The Camp Counselor supervises a designated group of children each day, organizes activities, leads games, and oversees campers during schedul",
+      "date_posted": "2026-12-18",
+      "salary": "$33,280 – $33,280",
+      "source": "Adzuna",
+      "j1_score": 82
+    }
+  ]
+}
