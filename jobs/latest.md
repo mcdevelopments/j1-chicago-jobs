@@ -1,15 +1,27 @@
 # 🏙️ Chicago J1 Summer Jobs — Daily Scan
 
-**Date:** December 30, 2026  
+**Date:** December 31, 2026  
 **Area:** Lincoln Park, Chicago, IL + 13 mile radius  
-**Total listings:** 4  
-**Top J1 picks (score ≥ 65):** 4
+**Total listings:** 5  
+**Top J1 picks (score ≥ 65):** 5
 
 > Automated daily scan for summer & seasonal jobs suited to a J1 Work & Travel visa holder. Jobs scored 0–100: entry-level, seasonal, hospitality roles score highest.
 
 ---
 
 ## ⭐ Top J1-Recommended Listings
+
+### Summer Camp Counselor
+**Company:** The Frances Xavier Warde School  
+**Location:** West Loop, Chicago  
+**Salary:** $35,880 – $45,760  
+**J1 Score:** 🟢 82/100  
+**Posted:** 2026-12-30 | **Source:** Adzuna  
+**Apply:** [View listing](https://www.adzuna.com/details/6026004532?utm_medium=api&utm_source=7c00c798)
+
+> We are hiring multiple Summer Camp Counselors for our early June through early August Day Camp located in downtown Chicago. Hosted in a premier independent school facility, our camp offers a full day of engaging activities including sports, crafts, cooking, science, and more. If you love working with children ages 4 through 13, enjoy being active, and want to create a fun and safe summer experience for campers, this is the perfect role for you! E
+
+---
 
 ### 2027 Summer Camp Counselor
 **Company:** Wilmette Park District  
