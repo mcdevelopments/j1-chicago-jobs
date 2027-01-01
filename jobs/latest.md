@@ -1,6 +1,6 @@
 # 🏙️ Chicago J1 Summer Jobs — Daily Scan
 
-**Date:** December 31, 2026  
+**Date:** January 01, 2027  
 **Area:** Lincoln Park, Chicago, IL + 13 mile radius  
 **Total listings:** 5  
 **Top J1 picks (score ≥ 65):** 5
@@ -23,6 +23,18 @@
 
 ---
 
+### Summer Camp Counselor
+**Company:** The Frances Xavier Warde School  
+**Location:** West Loop, Chicago  
+**Salary:** $35,880 – $45,760  
+**J1 Score:** 🟢 82/100  
+**Posted:** 2026-12-31 | **Source:** Adzuna  
+**Apply:** [View listing](https://www.adzuna.com/details/6026422846?utm_medium=api&utm_source=7c00c798)
+
+> Description We are hiring multiple Summer Camp Counselors for our early June through early August Day Camp located in downtown Chicago. Hosted in a premier independent school facility, our camp offers a full day of engaging activities including sports, crafts, cooking, science, and more. If you love working with children ages 4 through 13, enjoy being active, and want to create a fun and safe summer experience for campers, this is the perfect rol
+
+---
+
 ### 2027 Summer Camp Counselor
 **Company:** Wilmette Park District  
 **Location:** Wilmette, Cook County  
@@ -32,18 +44,6 @@
 **Apply:** [View listing](https://www.adzuna.com/details/6009776814?utm_medium=api&utm_source=7c00c798)
 
 > Description The Wilmette Park District offers Summer Short-term staff the following benefits: Individual Seasonal Beach and Pool Pass, One (1) parking decal for Gillson Beach (over 16 years of age only), Individual Center Fitness Club Membership for June – August the current year of employment. JOB SUMMARY: The Camp Counselor supervises a designated group of children each day, organizes activities, leads games, and oversees campers during schedul
-
----
-
-### Summer Camp Lifeguard & Counselor
-**Company:** Kenilworth Park District  
-**Location:** Kenilworth, Cook County  
-**Salary:** $33,280 – $37,440  
-**J1 Score:** 🟢 82/100  
-**Posted:** 2026-12-18 | **Source:** Adzuna  
-**Apply:** [View listing](https://www.adzuna.com/details/6009848559?utm_medium=api&utm_source=7c00c798)
-
-> KENILWORTH PARK DISTRICT SUMMER CAMP LIFEGUARD & COUNSELOR Part-Time / Seasonal Employment Location: Kenilworth Beach & Summer Camp Employment Dates: [Insert Summer 2027 Dates] Work Schedule: Monday – Friday or Tuesdays & Fridays Compensation: $16 - $18 Make a Difference This Summer! The Kenilworth Park District is looking for responsible, energetic, safety-conscious, and enthusiastic individuals to join our Summer Camp team as Lifeguards and Cou
 
 ---
 
